@@ -32,7 +32,7 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-07-11)
-- **Last commit**: 2026-11-25
+- **Last commit**: 2026-11-30
 - **Assets in release**: 12
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 50 · **Open PRs**: 2 · **Closed issues**: 8 · **Open issues**: 2 · **Commits**: 190
+- **Releases**: 6 · **Merged PRs**: 55 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 2 · **Commits**: 195
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 0 | 0 | 2 | 0 | 0 | 0 |
-| last60d | 2026-09-30 | 0 | 0 | 2 | 0 | 0 | 1 |
-| 90d | 2026-08-31 | 0 | 0 | 2 | 0 | 0 | 1 |
-| last180d | 2026-06-02 | 1 | 6 | 2 | 0 | 0 | 17 |
-| 360d | 2025-12-04 | 1 | 29 | 2 | 1 | 1 | 39 |
-| last720d | 2024-12-09 | 4 | 49 | 2 | 5 | 2 | 153 |
+| 30d | 2026-10-31 | 0 | 5 | 0 | 0 | 0 | 4 |
+| last60d | 2026-10-01 | 0 | 5 | 0 | 0 | 0 | 5 |
+| 90d | 2026-09-01 | 0 | 5 | 0 | 0 | 0 | 5 |
+| last180d | 2026-06-03 | 1 | 11 | 0 | 0 | 0 | 21 |
+| 360d | 2025-12-05 | 1 | 33 | 0 | 1 | 1 | 43 |
+| last720d | 2024-12-10 | 4 | 54 | 0 | 5 | 2 | 158 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for motus lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261129.yml` · 2026-11-29T07:28:50Z._
+_Snapshot: `data/card/261130.yml` · 2026-11-30T08:56:45Z._
