@@ -37,7 +37,7 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 158 · **Forks**: 9 · **Open issues**: 10 · **Contributors**: 6
+- **Stars**: 157 · **Forks**: 9 · **Open issues**: 10 · **Contributors**: 6
 
 ## Totals (cumulative)
 
@@ -47,12 +47,12 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-06 | 0 | 7 | 0 | 0 | 0 | 6 |
-| last60d | 2026-10-07 | 0 | 7 | 0 | 0 | 0 | 7 |
-| 90d | 2026-09-07 | 0 | 7 | 0 | 0 | 0 | 7 |
-| last180d | 2026-06-09 | 1 | 13 | 0 | 0 | 0 | 18 |
-| 360d | 2025-12-11 | 1 | 35 | 0 | 1 | 1 | 45 |
-| last720d | 2024-12-16 | 4 | 56 | 0 | 5 | 2 | 162 |
+| 30d | 2026-11-08 | 0 | 7 | 0 | 0 | 0 | 6 |
+| last60d | 2026-10-09 | 0 | 7 | 0 | 0 | 0 | 7 |
+| 90d | 2026-09-09 | 0 | 7 | 0 | 0 | 0 | 7 |
+| last180d | 2026-06-11 | 1 | 13 | 0 | 0 | 0 | 18 |
+| 360d | 2025-12-13 | 1 | 35 | 0 | 1 | 1 | 45 |
+| last720d | 2024-12-18 | 4 | 56 | 0 | 5 | 2 | 162 |
 
 ## Release assets
 
@@ -80,4 +80,4 @@ Install metadata for motus lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261206.yml` · 2026-12-06T07:31:44Z._
+_Snapshot: `data/card/261208.yml` · 2026-12-08T11:49:58Z._
