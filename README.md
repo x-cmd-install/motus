@@ -32,7 +32,7 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.0` (2026-07-11)
-- **Last commit**: 2026-12-06
+- **Last commit**: 2026-12-11
 - **Assets in release**: 12
 
 ## Popularity
@@ -41,18 +41,18 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 6 · **Merged PRs**: 57 · **Open PRs**: 1 · **Closed issues**: 8 · **Open issues**: 2 · **Commits**: 199
+- **Releases**: 6 · **Merged PRs**: 59 · **Open PRs**: 0 · **Closed issues**: 8 · **Open issues**: 2 · **Commits**: 203
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 7 | 1 | 0 | 0 | 6 |
-| last60d | 2026-10-11 | 0 | 7 | 1 | 0 | 0 | 7 |
-| 90d | 2026-09-11 | 0 | 7 | 1 | 0 | 0 | 7 |
-| last180d | 2026-06-13 | 1 | 13 | 1 | 0 | 0 | 18 |
-| 360d | 2025-12-15 | 1 | 35 | 1 | 1 | 1 | 45 |
-| last720d | 2024-12-20 | 4 | 56 | 1 | 5 | 2 | 162 |
+| 30d | 2026-11-11 | 0 | 9 | 0 | 0 | 0 | 8 |
+| last60d | 2026-10-12 | 0 | 9 | 0 | 0 | 0 | 9 |
+| 90d | 2026-09-12 | 0 | 9 | 0 | 0 | 0 | 9 |
+| last180d | 2026-06-14 | 1 | 15 | 0 | 0 | 0 | 20 |
+| 360d | 2025-12-16 | 1 | 37 | 0 | 1 | 1 | 47 |
+| last720d | 2024-12-21 | 4 | 58 | 0 | 5 | 2 | 166 |
 
 ## Release assets
 
@@ -71,6 +71,14 @@ Total: **1,373** lines of code across **13** files in the top 5 languages.
 | [motus_0.5.0_linux_amd64.tar.gz](https://github.com/oleiade/motus/releases/download/v0.5.0/motus_0.5.0_linux_amd64.tar.gz) | 14.2 MiB | `native/linux/x64` |
 | [motus_0.5.0_linux_arm64.tar.gz](https://github.com/oleiade/motus/releases/download/v0.5.0/motus_0.5.0_linux_arm64.tar.gz) | 13.8 MiB | `native/linux/arm64` |
 
+## Distribution status
+
+Reported by **5** distros on [repology.org](https://repology.org/project/motus). **4** are ✅ on the latest upstream release, **1** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Nix unstable | `0.5.0` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for motus lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `motus` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -80,4 +88,4 @@ Install metadata for motus lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:40:40Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:03:43Z._
