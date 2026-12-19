@@ -47,12 +47,12 @@ Total: **1,368** lines of code across **13** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 12 | 0 | 0 | 0 | 11 |
-| last60d | 2026-10-19 | 0 | 12 | 0 | 0 | 0 | 12 |
-| 90d | 2026-09-19 | 0 | 12 | 0 | 0 | 0 | 12 |
-| last180d | 2026-06-21 | 1 | 17 | 0 | 0 | 0 | 23 |
-| 360d | 2025-12-23 | 1 | 40 | 0 | 1 | 1 | 50 |
-| last720d | 2024-12-28 | 4 | 61 | 0 | 5 | 2 | 171 |
+| 30d | 2026-11-19 | 0 | 12 | 0 | 0 | 0 | 11 |
+| last60d | 2026-10-20 | 0 | 12 | 0 | 0 | 0 | 12 |
+| 90d | 2026-09-20 | 0 | 12 | 0 | 0 | 0 | 12 |
+| last180d | 2026-06-22 | 1 | 17 | 0 | 0 | 0 | 23 |
+| 360d | 2025-12-24 | 1 | 39 | 0 | 1 | 1 | 50 |
+| last720d | 2024-12-29 | 4 | 61 | 0 | 5 | 2 | 171 |
 
 ## Release assets
 
@@ -88,4 +88,4 @@ Install metadata for motus lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261218.yml` · 2026-12-18T05:09:12Z._
+_Snapshot: `data/card/261219.yml` · 2026-12-19T05:00:54Z._
