@@ -55,3 +55,27 @@
     - beneritter@gmail.com
   licenses:
     - AGPL-3.0-only
+- repo: vaur
+  srcname: motus
+  binname: motus
+  visiblename: motus
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: A dead simple password generator
+  maintainers:
+    - kemelzaidan@aur
+  licenses:
+    - AGPL-3.0-only
+- repo: vaur
+  srcname: motus-bin
+  binname: motus-bin
+  visiblename: motus-bin
+  version: 0.5.0
+  origversion: 0.5.0-1
+  status: newest
+  summary: A dead simple password generator
+  maintainers:
+    - nicknb@aur
+  licenses:
+    - AGPL-3.0-only
