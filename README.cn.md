@@ -32,7 +32,7 @@ x install motus
 ## 发布
 
 - **最新版本**: `v0.5.0` (2026-07-11)
-- **最近提交**: 2026-12-29
+- **最近提交**: 2027-01-01
 - **Release 含资产**: 12 个
 
 ## 流行度
@@ -41,18 +41,18 @@ x install motus
 
 ## 累计统计
 
-- **发布数**: 6 · **已合并 PR**: 68 · **开放 PR**: 1 · **已关闭 issue**: 8 · **开放 issue**: 2 · **提交数**: 214
+- **发布数**: 6 · **已合并 PR**: 69 · **开放 PR**: 0 · **已关闭 issue**: 8 · **开放 issue**: 2 · **提交数**: 215
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 12 | 1 | 0 | 0 | 12 |
-| last60d | 2026-11-02 | 0 | 18 | 1 | 0 | 0 | 17 |
-| 90d | 2026-10-03 | 0 | 18 | 1 | 0 | 0 | 18 |
-| last180d | 2026-07-05 | 1 | 23 | 1 | 0 | 0 | 29 |
-| 360d | 2026-01-06 | 1 | 44 | 1 | 1 | 1 | 55 |
-| last720d | 2025-01-11 | 4 | 67 | 1 | 5 | 2 | 177 |
+| 30d | 2026-12-03 | 0 | 13 | 0 | 0 | 0 | 13 |
+| last60d | 2026-11-03 | 0 | 19 | 0 | 0 | 0 | 18 |
+| 90d | 2026-10-04 | 0 | 19 | 0 | 0 | 0 | 19 |
+| last180d | 2026-07-06 | 1 | 24 | 0 | 0 | 0 | 30 |
+| 360d | 2026-01-07 | 1 | 45 | 0 | 1 | 1 | 56 |
+| last720d | 2025-01-12 | 4 | 68 | 0 | 5 | 2 | 178 |
 
 ## Release 资产
 
@@ -71,14 +71,6 @@ x install motus
 | [motus_0.5.0_linux_amd64.tar.gz](https://github.com/oleiade/motus/releases/download/v0.5.0/motus_0.5.0_linux_amd64.tar.gz) | 14.2 MiB | `native/linux/x64` |
 | [motus_0.5.0_linux_arm64.tar.gz](https://github.com/oleiade/motus/releases/download/v0.5.0/motus_0.5.0_linux_arm64.tar.gz) | 13.8 MiB | `native/linux/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/motus) 上共有 **7** 个发行版报告此项目。**6** 个 ✅ 已是最新上游版本，**1** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Nix unstable | `0.5.0` | ✅ latest |
-
 ## 改进这些数据
 
 motus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `motus` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -88,4 +80,4 @@ motus 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/270101.yml` · 2027-01-01T06:40:56Z._
+_数据快照: `data/card/270102.yml` · 2027-01-02T05:59:08Z._
